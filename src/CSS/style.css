@@ -1,0 +1,161 @@
+.body{
+	margin: 0;
+	padding: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin: 1rem;
+}
+
+.link{
+	text-decoration: none;
+	font-size: 1rem;
+	margin-inline: 1rem;
+}
+.nav-style {
+	background-color: #d2d2d2;
+	border-radius: 10px;
+}
+
+img {
+	height: 200px;
+}
+
+.btn,
+button {
+	min-width: 120px;
+	margin-inline: 1rem;
+}
+
+.btn-primary {
+	background-color: rgb(169, 87, 19) !important;
+	border: none;
+}
+
+.btn-primary:hover {
+	background-color: rgb(130, 63, 5) !important;
+}
+
+
+input {
+	margin-inline: 1rem;
+}
+
+.heading {
+	color: #111827;
+}
+
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	justify-content: center;
+}
+
+.card {
+	background: #ffffff;
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+	padding: 1rem;
+	width: 280px;
+	display: flex;
+	flex-direction: column;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.5rem;
+	margin-bottom: 0.5rem;
+}
+
+.brand {
+	font-weight: 700;
+}
+
+.name {
+	color: #333;
+	font-size: 1rem;
+}
+
+.price {
+	color: #8f5c30;
+	font-weight: 700;
+}
+
+.features {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin-top: 0.5rem;
+}
+
+.feature {
+	background: #efe7d9;
+	;
+	border-radius: 999px;
+	padding: 0.25rem 0.6rem;
+	font-size: 0.8rem;
+	color: #111827;
+	border: 1px solid #8f5c30;
+	transition: background-color 0.15s ease, color 0.15s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.read-more-button {
+	background: #8f5c30;
+	color: #ffffff;
+	border: none;
+	border-radius: 50px;
+	padding: 0.5rem 0.9rem;
+	font-size: 0.8rem;
+	cursor: pointer;
+	transition: background-color 0.15s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.read-more-button:hover {
+	background: #75534c;
+	color: #fff;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 10px rgba(55, 48, 163, 0.06);
+}
+
+@media (max-width: 600px) {
+	.card {
+		width: 100%;
+	}
+}
+
+.btn {
+	margin: 1rem;
+}
+
+.college-component {
+	background-color: rgb(236, 174, 174);
+	padding: 1rem;
+}
+
+.class-component {
+	background-color: rgb(249, 249, 85);
+	padding: 1rem;
+}
+
+.student-component {
+	background-color: rgb(137, 212, 187);
+	padding: 1rem;
+}
+
+.subject-component {
+	background-color: rgb(239, 205, 141);
+	padding: 1rem;
+}
