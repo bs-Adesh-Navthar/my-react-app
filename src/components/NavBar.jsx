@@ -1,10 +1,18 @@
 import { Nav, Navbar, Container, NavDropdown } from "react-bootstrap"
-import { Outlet } from "react-router-dom"
+import { Outlet, NavLink } from "react-router-dom"
 
 export default function NavBar() {
     return (
         <div>
             <Navbar expand="lg" className=" nav-style">
+                <Nav>
+                    <NavLink to="/UseEffect">
+                        Nav Link
+                    </NavLink>
+                    <NavLink className="link" to="/Clock">
+                        Nav Link
+                    </NavLink>
+                </Nav>
                 <Container>
                     <Navbar.Brand href="/">Basic React 19 Project</Navbar.Brand>
                     <Navbar.Toggle aria-controls="basic-navbar-nav" />
@@ -35,6 +43,11 @@ export default function NavBar() {
                                 <NavDropdown.Item href="/College">College</NavDropdown.Item>
                                 <NavDropdown.Item href="/UseToggleHook">Use Toggle Hook</NavDropdown.Item>
                                 <NavDropdown.Item href="/NestedRouter">Nested Router</NavDropdown.Item>
+                                <NavDropdown.Item href="/UserList">User List</NavDropdown.Item>
+                                <NavDropdown.Item href="/UserList/List">List</NavDropdown.Item>
+                                <NavDropdown.Item href="/NavLinkPage">NavLink Page</NavDropdown.Item>
+                                <NavDropdown.Item href="/Users">Users From API</NavDropdown.Item>
+                                <NavDropdown.Item href="/UseReducerHook">useReducer Hook</NavDropdown.Item>
                             </NavDropdown>
                         </Nav>
                     </Navbar.Collapse>

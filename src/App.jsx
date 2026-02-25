@@ -2,6 +2,7 @@ import { Routes, Route, Navigate } from "react-router-dom"
 import "./CSS/style.css"
 import Navbar from "./components/NavBar"
 import Home from "./pages/Home"
+import NavLinkPage from "./pages/NavLinkPage"
 import StateEvent from "./pages/StateEvent"
 import SkillsCheckbox from "./pages/SkillsCheckbox"
 import Gender from "./pages/Radio"
@@ -31,7 +32,10 @@ import SecondChlid from "./components/SecondChild"
 import ThirdChlid from "./components/ThirdChild"
 import FourthChild from "./components/FourthChild"
 import FifthChlid from "./components/FifthChild"
-
+import UserList from "./pages/UserList"
+import UserDetails from "./pages/UserDetails"
+import Users from "./pages/Users"
+import UseReducerHook from "./pages/useReducer"
 const App = () => {
 	return (
 		<div className="px-5 py-3 text-center">
@@ -78,6 +82,7 @@ const App = () => {
 			<Routes>
 				<Route element={<Navbar />}>
 					<Route path="/" element={<Home />} />
+					<Route path="/NavLinkPage" element={<NavLinkPage />} />
 					<Route path="/StateEvent" element={<StateEvent />} />
 					<Route path="/SkillsCheckbox" element={<SkillsCheckbox />} />
 					<Route path="/Radio" element={<Gender />} />
@@ -101,18 +106,22 @@ const App = () => {
 					<Route path="/FragmentComponent" element={<FragmentComponent />} />
 					<Route path="/College" element={<College />} />
 					<Route path="/UseToggleHook" element={<UseToggleHook />} />
-				</Route>
-				<Route path="/NestedRouter" element={<NestedRouter />} >
-					<Route path="firstChild" element={<FirstChlid />} >
-						<Route index element={<SecondChlid />} />
-						<Route path="thirdChild" element={<ThirdChlid />} />
-						<Route path="fourthChild" element={<FourthChild />} />
-						<Route path="fifthChild" element={<FifthChlid />} />
+					<Route path="/NestedRouter" element={<NestedRouter />} >
+						<Route path="firstChild" element={<FirstChlid />} >
+							<Route index element={<SecondChlid />} />
+							<Route path="thirdChild" element={<ThirdChlid />} />
+							<Route path="fourthChild" element={<FourthChild />} />
+							<Route path="fifthChild" element={<FifthChlid />} />
+						</Route>
 					</Route>
+					<Route path="/UserList" element={<UserList />} />
+					<Route path="/UserList/:id/:name?" element={<UserDetails />} />
+					<Route path="/Users" element={<Users />} />
+					<Route path="/UseReducerHook" element={<UseReducerHook />} />
 				</Route>
 
 				{/* Automatically navigate to Home page */}
-				<Route path="*" element={<Navigate to="/" />} />
+				{/* <Route path="*" element={<Navigate to="/" />} /> */}
 
 				{/* Error 404 Page */}
 				{/* <Route path="*" element={<h1 className="fw-bold m-5">Page Not Found</h1>} /> */}
