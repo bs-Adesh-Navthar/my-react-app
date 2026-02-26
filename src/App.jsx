@@ -36,6 +36,9 @@ import UserList from "./pages/UserList"
 import UserDetails from "./pages/UserDetails"
 import Users from "./pages/Users"
 import UseReducerHook from "./pages/useReducer"
+import LazyLoading from "./pages/LazyLoader"
+import UseApiReact from "./pages/UseApiReact"
+
 const App = () => {
 	return (
 		<div className="px-5 py-3 text-center">
@@ -118,6 +121,8 @@ const App = () => {
 					<Route path="/UserList/:id/:name?" element={<UserDetails />} />
 					<Route path="/Users" element={<Users />} />
 					<Route path="/UseReducerHook" element={<UseReducerHook />} />
+					<Route path="/LazyLoading" element={<LazyLoading />} />
+					<Route path="/useApiReact" element={<UseApiReact />} />
 				</Route>
 
 				{/* Automatically navigate to Home page */}

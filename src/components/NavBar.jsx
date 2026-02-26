@@ -48,6 +48,8 @@ export default function NavBar() {
                                 <NavDropdown.Item href="/NavLinkPage">NavLink Page</NavDropdown.Item>
                                 <NavDropdown.Item href="/Users">Users From API</NavDropdown.Item>
                                 <NavDropdown.Item href="/UseReducerHook">useReducer Hook</NavDropdown.Item>
+                                <NavDropdown.Item href="/LazyLoading">Lazy Loading</NavDropdown.Item>
+                                <NavDropdown.Item href="/useApiReact">useApiReact</NavDropdown.Item>
                             </NavDropdown>
                         </Nav>
                     </Navbar.Collapse>
