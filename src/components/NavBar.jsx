@@ -50,6 +50,7 @@ export default function NavBar() {
                                 <NavDropdown.Item href="/UseReducerHook">useReducer Hook</NavDropdown.Item>
                                 <NavDropdown.Item href="/LazyLoading">Lazy Loading</NavDropdown.Item>
                                 <NavDropdown.Item href="/useApiReact">useApiReact</NavDropdown.Item>
+                                <NavDropdown.Item href="/colorMixture">Color Mixture</NavDropdown.Item>
                             </NavDropdown>
                         </Nav>
                     </Navbar.Collapse>
