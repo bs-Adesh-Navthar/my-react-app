@@ -38,6 +38,7 @@ import Users from "./pages/Users"
 import UseReducerHook from "./pages/useReducer"
 import LazyLoading from "./pages/LazyLoader"
 import UseApiReact from "./pages/UseApiReact"
+import ColorMixture from "./pages/ColorMixture"
 
 const App = () => {
 	return (
@@ -123,6 +124,7 @@ const App = () => {
 					<Route path="/UseReducerHook" element={<UseReducerHook />} />
 					<Route path="/LazyLoading" element={<LazyLoading />} />
 					<Route path="/useApiReact" element={<UseApiReact />} />
+					<Route path="/colorMixture" element={<ColorMixture />} />
 				</Route>
 
 				{/* Automatically navigate to Home page */}
